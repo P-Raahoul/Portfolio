@@ -3,7 +3,7 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
-  // Le site est publié sur https://p-raahoul.github.io/portfolio/
-  // Si tu renommes le dépôt GitHub, change ce chemin aussi.
-  base: '/portfolio/',
+  // Chemins relatifs : le site marche sur https://p-raahoul.github.io/Portfolio/
+  // et continue de marcher si tu renommes le dépôt.
+  base: './',
 })

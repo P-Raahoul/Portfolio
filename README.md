@@ -49,6 +49,6 @@ src/
 
 ## Mettre en ligne
 
-Le site est publié automatiquement sur **https://p-raahoul.github.io/portfolio/**.
+Le site est publié automatiquement sur **https://p-raahoul.github.io/Portfolio/**.
 À chaque `git push` sur la branche `main`, GitHub Actions reconstruit le site et le met
 en ligne en 1 à 2 minutes (onglet **Actions** du dépôt pour suivre).
