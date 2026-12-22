@@ -49,5 +49,6 @@ src/
 
 ## Mettre en ligne
 
-`npm run build` crée un dossier `dist/` que tu peux héberger gratuitement
-(Netlify, Vercel ou GitHub Pages).
+Le site est publié automatiquement sur **https://p-raahoul.github.io/portfolio/**.
+À chaque `git push` sur la branche `main`, GitHub Actions reconstruit le site et le met
+en ligne en 1 à 2 minutes (onglet **Actions** du dépôt pour suivre).
